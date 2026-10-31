@@ -247,16 +247,16 @@ export default function Projects({ projects }: { projects: ProjectItem[] }) {
                     key={project._id}
                     className="flex flex-col sm:flex-row sm:items-center justify-between py-3 px-3 rounded-lg hover:bg-[rgba(255,255,255,0.02)] transition-colors gap-2"
                   >
-                    <div className="flex items-center gap-3">
-                      <span className="text-[14px] font-medium text-[var(--color-paper)]">
+                    <div className="flex flex-wrap items-center gap-3">
+                      <span className="font-serif text-[1.15rem] leading-tight text-[var(--color-paper)]">
                         {project.title}
                       </span>
                       {project.status && (
-                        <span className="tag text-[10px] py-0 px-1.5">
+                        <span className="tag text-[11px] py-0.5 px-2">
                           {project.status}
                         </span>
                       )}
-                      <span className="mono text-[12px] text-[var(--color-fog)] hidden md:inline">
+                      <span className="mono hidden text-[11px] text-[var(--color-fog)] md:inline">
                         {project.tags.slice(0, 3).join(" · ")}
                       </span>
                     </div>

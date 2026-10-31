@@ -7,4 +7,4 @@ export const siteUrl =
 export const siteName = "Chaitanya";
 
 export const siteDescription =
-  "Chaitanya is a full stack developer building web products end to end — real-time interfaces, APIs and databases that hold up in production.";
+  "Chaitanya is a full stack developer building high-traffic web products end to end — 200K+ peak-day visitors on Redis, 20K+ records on PostgreSQL, and live platforms on Next.js.";

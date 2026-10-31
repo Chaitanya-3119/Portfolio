@@ -97,6 +97,7 @@ export default async function Home() {
         name={data.profile.shortName ?? data.profile.name}
         email={data.profile.email}
         availability={data.profile.availability}
+        location={data.profile.location}
         links={primaryNav}
         socialLinks={data.profile.socialLinks}
       />

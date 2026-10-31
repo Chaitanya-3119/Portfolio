@@ -83,6 +83,10 @@ export async function POST(req?: Request) {
     }
 
     // 3. Seed / Upsert Projects
+    if (shouldRefresh) {
+      // Remove legacy duplicate created under a misspelled slug.
+      await Project.deleteMany({ slug: "ecogaurdian" });
+    }
     const projectCount = await Project.countDocuments();
     if (projectCount === 0 || shouldRefresh) {
       for (const p of fallbackProjects) {

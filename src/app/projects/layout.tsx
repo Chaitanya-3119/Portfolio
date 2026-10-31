@@ -22,6 +22,7 @@ export default function ProjectsLayout({
         name={fallbackProfile.shortName ?? fallbackProfile.name}
         email={fallbackProfile.email}
         availability={fallbackProfile.availability}
+        location={fallbackProfile.location}
         links={primaryNav}
         socialLinks={fallbackProfile.socialLinks}
       />

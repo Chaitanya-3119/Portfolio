@@ -33,12 +33,12 @@ export default function About({
       label: "Live products in production, not demos",
     },
     {
-      stat: "Full stack",
-      label: "Interface, API, database and deploy — end to end",
+      stat: "200K+",
+      label: "Peak-day visitors handled with Redis",
     },
     {
-      stat: "TypeScript",
-      label: "Typed end to end, from React interfaces to Postgres schemas",
+      stat: "20K+",
+      label: "Donor records managed in PostgreSQL",
     },
   ];
 
@@ -96,7 +96,10 @@ export default function About({
 
           <div>
             <Reveal index={1}>
-              <p className="text-[clamp(1.05rem,1.6vw,1.3rem)] leading-[1.65]" style={{ color: "var(--color-paper)" }}>
+              <p
+                className="max-w-[64ch] text-pretty text-[clamp(1rem,1.3vw,1.1rem)] leading-[1.8]"
+                style={{ color: "var(--color-fog)" }}
+              >
                 {profile.bio}
               </p>
             </Reveal>

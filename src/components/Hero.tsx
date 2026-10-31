@@ -76,6 +76,12 @@ export default function Hero({
           ...nonDrmProjects.filter((p) => !picked.some((x) => x._id === p._id)),
         ].slice(0, 3);
 
+  const metrics = [
+    { value: "200K+", label: "Peak-day visitors" },
+    { value: "20K+", label: "Donor records" },
+    { value: "04", label: "Live products" },
+  ];
+
   return (
     <section id="top" className="relative overflow-hidden pt-32 pb-16 sm:pt-36">
       {/* hairline grid */}
@@ -122,7 +128,31 @@ export default function Hero({
             </Reveal>
 
             <Reveal index={3}>
-              <div className="mt-9 flex flex-wrap items-center gap-3">
+              <dl
+                className="mt-10 grid grid-cols-3 gap-x-6 gap-y-4 border-y py-5"
+                style={{ borderColor: "var(--color-line)" }}
+              >
+                {metrics.map(({ value, label }) => (
+                  <div key={label}>
+                    <dt className="sr-only">{label}</dt>
+                    <dd>
+                      <span
+                        className="font-serif text-[clamp(1.55rem,3.2vw,2.1rem)] leading-none tracking-[-0.02em]"
+                        style={{ color: "var(--color-accent)" }}
+                      >
+                        {value}
+                      </span>
+                      <span className="mono mt-2 block text-[10px] uppercase leading-snug tracking-[0.14em]">
+                        {label}
+                      </span>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </Reveal>
+
+            <Reveal index={4}>
+              <div className="mt-8 flex flex-wrap items-center gap-3">
                 <a href="#work" className="btn btn-solid">
                   See selected work
                   <ArrowUpRight size={16} aria-hidden="true" />
@@ -133,7 +163,7 @@ export default function Hero({
               </div>
             </Reveal>
 
-            <Reveal index={4}>
+            <Reveal index={5}>
               <dl
                 className="mt-14 flex flex-wrap items-center gap-x-10 gap-y-4 pt-6"
                 style={{ borderTop: "1px solid var(--color-line)" }}
@@ -168,7 +198,7 @@ export default function Hero({
           </div>
 
           {featured.length > 0 && (
-            <Reveal index={5} className="lg:pb-2">
+            <Reveal index={6} className="lg:pb-2">
               <div>
                 <p className="mono uppercase tracking-[0.18em]">
                   Live right now

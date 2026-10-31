@@ -26,13 +26,13 @@ type Product = {
 
 const products: Product[] = [
   {
-    name: "Harekrisna Vizag",
+    name: "Hare Krishna Vizag",
     domain: "harekrishnavizag.org",
     status: "Live",
     accent: "var(--color-accent)",
     icon: Globe,
     description:
-      "The main public site — profile, services, stories and ways to reach back. Runs the same donation and call-from-phone services as the donor-care cell.",
+      "The main public platform — 200K+ peak-day visitors, online donations, event registrations, volunteer QR access, and community outreach on Next.js, PostgreSQL, and Redis.",
     links: [
       { label: "Visit site", url: "https://harekrishnavizag.org", icon: ExternalLink },
       { label: "Contacts", url: "/#contact", icon: ArrowUpRight },
@@ -58,7 +58,7 @@ const products: Product[] = [
     accent: "var(--color-accent)",
     icon: Shield,
     description:
-      "Behind the scenes of both sites. Central admin managing every donation across Harekrisna Vizag and MakonisSoft, plus the automated laptop-to-phone calling system.",
+      "The internal CRM behind HKM operations — 20,000+ donor records across 4 centers, live donation auditing, and a one-click laptop-to-phone calling system.",
     links: [
       { label: "Admin login", url: "https://drm.harekrishnavizag.org", icon: ExternalLink },
       { label: "Install DRM APK", url: "https://drm.harekrishnavizag.org/drm.apk", icon: ExternalLink },
@@ -87,10 +87,10 @@ export default function ServicesPage() {
         <p className="eyebrow">Services</p>
         <h1 className="display mt-5">Services you can use.</h1>
         <p className="lede mt-6">
-          Each product below is a live site you can visit right now. Everything
-          here is connected — the donor-care cell sits behind the scenes of both
-          Harekrisna Vizag and MakonisSoft, so every donation and every call is
-          handled in one place.
+          Each product below is live in production. The main platform and
+          careers portal run on PostgreSQL, the donor CRM handles 20,000+
+          records across 4 centers, and Redis keeps 200K+ peak-day visitors
+          moving without slowing down.
         </p>
       </Reveal>
 
@@ -125,7 +125,10 @@ export default function ServicesPage() {
                 <span className="tag">{product.status}</span>
               </div>
 
-              <p className="px-5 py-3.5 leading-relaxed text-[0.92rem]">
+              <p
+                className="px-5 py-3.5 text-[0.92rem] leading-relaxed"
+                style={{ color: "var(--color-fog)" }}
+              >
                 {product.description}
               </p>
 
@@ -156,7 +159,7 @@ export default function ServicesPage() {
         })}
       </div>
 
-      <p className="mono mt-12 text-center text-[0.85rem] tracking-[0.12em]">
+      <p className="lede mx-auto mt-12 text-center text-[0.95rem]">
         Need something custom — a donation endpoint, a call-from-laptop flow, a
         careers form? Every product above is a real API you can call.
       </p>

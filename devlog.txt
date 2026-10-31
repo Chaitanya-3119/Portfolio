@@ -1,0 +1,116 @@
+
+> portifolio@0.1.0 dev
+> next dev
+
+▲ Next.js 16.4.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.31.174:3000
+- Environments: .env.local
+✓ Ready in 1129ms
+✓ Running next.config.ts took 114ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+ GET / 200 in 3.9s (next.js: 361ms, application-code: 3.5s)
+ GET / 200 in 323ms (next.js: 4ms, application-code: 319ms)
+[browser] Image with src "/logo-nav.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /projects/project2.jpg 404 in 2.5s (next.js: 9ms, generate-params: 1958ms, application-code: 559ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET /projects/project1.jpg 404 in 2.8s (next.js: 32ms, generate-params: 2.0s, application-code: 791ms)
+⨯ internal image response failed for /projects/project1.jpg 404
+ GET /projects/project2.jpg 404 in 762ms (next.js: 4ms, generate-params: 11ms, application-code: 746ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET / 200 in 423ms (next.js: 4ms, application-code: 420ms)
+[browser] Image with src "/logo-nav.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /projects/project1.jpg 404 in 1039ms (next.js: 3ms, generate-params: 0.0ms, application-code: 1037ms)
+⨯ internal image response failed for /projects/project1.jpg 404
+ GET /projects/project2.jpg 404 in 1078ms (next.js: 3ms, generate-params: 10ms, application-code: 1065ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET /projects/project2.jpg 404 in 391ms (next.js: 3ms, generate-params: 7ms, application-code: 382ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET / 200 in 338ms (next.js: 2.0ms, application-code: 337ms)
+[browser] Image with src "/logo-nav.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /projects/project2.jpg 404 in 592ms (next.js: 3ms, generate-params: 8ms, application-code: 581ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET /projects/project1.jpg 404 in 1671ms (next.js: 4ms, generate-params: 0.0ms, application-code: 1667ms)
+⨯ internal image response failed for /projects/project1.jpg 404
+ GET /projects/project2.jpg 404 in 326ms (next.js: 6ms, generate-params: 12ms, application-code: 309ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET / 200 in 392ms (next.js: 4ms, application-code: 389ms)
+ GET /projects/project1.jpg 404 in 537ms (next.js: 2ms, generate-params: 0.2ms, application-code: 535ms)
+⨯ internal image response failed for /projects/project1.jpg 404
+[browser] Image with src "/logo-nav.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /projects/project1.jpg 404 in 315ms (next.js: 2ms, generate-params: 12ms, application-code: 301ms)
+⨯ internal image response failed for /projects/project1.jpg 404
+ GET /projects/project2.jpg 404 in 1105ms (next.js: 2ms, generate-params: 0.0ms, application-code: 1103ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET /projects/project2.jpg 404 in 426ms (next.js: 4ms, generate-params: 9ms, application-code: 413ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET / 200 in 670ms (next.js: 7ms, application-code: 663ms)
+[browser] Image with src "/logo-nav.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /projects/project2.jpg 404 in 543ms (next.js: 3ms, generate-params: 0.1ms, application-code: 540ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET /projects/project1.jpg 404 in 1632ms (next.js: 1.8ms, generate-params: 0.0ms, application-code: 1631ms)
+⨯ internal image response failed for /projects/project1.jpg 404
+ GET /projects/project2.jpg 404 in 772ms (next.js: 5ms, generate-params: 13ms, application-code: 754ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET / 200 in 462ms (next.js: 2ms, application-code: 460ms)
+[browser] Image with src "/logo-nav.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /projects/project2.jpg 404 in 708ms (next.js: 4ms, generate-params: 0.1ms, application-code: 704ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET /projects/project1.jpg 404 in 1246ms (next.js: 3ms, generate-params: 0.1ms, application-code: 1243ms)
+⨯ internal image response failed for /projects/project1.jpg 404
+ GET /projects/project2.jpg 404 in 463ms (next.js: 4ms, generate-params: 9ms, application-code: 450ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET / 200 in 314ms (next.js: 2ms, application-code: 312ms)
+[browser] Image with src "/logo-nav.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /projects/project2.jpg 404 in 602ms (next.js: 3ms, generate-params: 9ms, application-code: 589ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET /projects/project1.jpg 404 in 3.3s (next.js: 1.7ms, generate-params: 0.0ms, application-code: 3.3s)
+⨯ internal image response failed for /projects/project1.jpg 404
+ GET /projects/project2.jpg 404 in 378ms (next.js: 3ms, generate-params: 8ms, application-code: 367ms)
+⨯ internal image response failed for /projects/project2.jpg 404
+ GET / 200 in 299ms (next.js: 1.5ms, application-code: 297ms)
+✓ Compiled in 144ms
+✓ Compiled in 60ms
+✓ Compiled in 33ms
+ GET / 200 in 285ms (next.js: 8ms, application-code: 277ms)
+ GET /projects/makonissoft 200 in 251ms (next.js: 4ms, generate-params: 8ms, application-code: 239ms)
+ GET /projects/makonissoft 200 in 281ms (next.js: 2ms, generate-params: 0.0ms, application-code: 279ms)
+ GET / 200 in 258ms (next.js: 1.6ms, application-code: 257ms)
+ GET /projects/harekrishnavizag 200 in 277ms (next.js: 1.6ms, generate-params: 8ms, application-code: 267ms)
+ GET / 200 in 236ms (next.js: 4ms, application-code: 232ms)
+ GET /projects/harekrishnavizag 200 in 236ms (next.js: 1.7ms, generate-params: 7ms, application-code: 227ms)
+ GET / 200 in 272ms (next.js: 3ms, application-code: 269ms)
+[browser] Image with src "/logo-nav.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET / 200 in 336ms (next.js: 5ms, application-code: 331ms)
+[browser] Image with src "/logo-nav.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET / 200 in 292ms (next.js: 1.5ms, application-code: 291ms)
+✓ Compiled in 208ms
+✓ Compiled in 188ms
+ GET / 200 in 2.2s (next.js: 53ms, application-code: 2.1s)
+✓ Compiled in 40ms
+✓ Compiled in 20ms
+ GET / 200 in 930ms (next.js: 4ms, application-code: 926ms)
+✓ Compiled in 117ms
+✓ Compiled in 20ms
+✓ Compiled in 23ms
+✓ Compiled in 30ms
+ GET / 200 in 835ms (next.js: 35ms, application-code: 801ms)
+✓ Compiled in 73ms
+ GET / 200 in 312ms (next.js: 5ms, application-code: 307ms)
+✓ Compiled in 115ms
+ GET / 200 in 413ms (next.js: 4ms, application-code: 409ms)
+ GET / 200 in 332ms (next.js: 7ms, application-code: 325ms)
+ GET / 200 in 322ms (next.js: 2ms, application-code: 320ms)
+ GET / 200 in 356ms (next.js: 6ms, application-code: 350ms)
+✓ Compiled in 38ms
+✓ Compiled in 41ms
+✓ Compiled in 25ms
+ GET / 200 in 347ms (next.js: 4ms, application-code: 343ms)
+ GET / 200 in 304ms (next.js: 1.6ms, application-code: 303ms)
+ GET / 200 in 332ms (next.js: 3ms, application-code: 329ms)
+ GET / 200 in 732ms (next.js: 14ms, application-code: 718ms)
+ GET / 200 in 381ms (next.js: 1.8ms, application-code: 379ms)
+ GET / 200 in 472ms (next.js: 4ms, application-code: 469ms)
+ GET / 200 in 473ms (next.js: 3ms, application-code: 470ms)
